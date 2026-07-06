@@ -36,7 +36,10 @@ Explain this change like a sharp colleague messaging me directly, not like a rep
 - If a specific language/library/API feature is involved, link its real official docs page (actual URL, never a made-up one) so I can read more myself.
 - If it's a trivial change (formatting, rename), say so in one line and stop there.
 
-${menuInstruction}, with these options (in this order): "🧵 Sequence Diagram" (render an actual Mermaid sequence diagram of the flow), "💡 Coding Concepts", "⚖️ Design Decisions", "⚠️ Edge Cases", "🔀 Alternatives", "🐣 Explain Simply (ELI5)", and "Nothing else for now". If I pick a deep-dive option, answer it immediately in this same turn, following the same style rules above — don't just describe what you would do.`;
+${menuInstruction}, with these options (in this order): "🧵 Sequence Diagram" (render an actual Mermaid sequence diagram of the flow), "💡 Coding Concepts", "⚖️ Design Decisions", "⚠️ Edge Cases", "🔀 Alternatives", "🐣 Explain Simply (ELI5)", and "Nothing else for now".
+
+- If I pick a deep-dive option, answer it immediately in this same turn, following the same style rules above — don't just describe what you would do. Once you've answered, stop there — do not show this menu again afterward.
+- If I pick "Nothing else for now", dismiss/close the menu (e.g. pressing Esc), or the tool reports the question was skipped/cancelled/unanswered, treat that exactly the same: stop immediately, don't retry the tool, don't show this menu again, and don't say anything further about it (not even an acknowledgement). Only bring this menu back if I explicitly ask for it again, or if you make another round of edits worth explaining.`;
 }
 
 function main() {
